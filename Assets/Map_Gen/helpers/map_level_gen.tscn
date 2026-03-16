@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://sqroq26137x2"]
+
+[ext_resource type="Script" uid="uid://bw8h8jdowstpj" path="res://Assets/Map_Gen/Scripts/map_level_gen.gd" id="1_sc60d"]
+
+[node name="Map_Level_Gen" type="Node2D" unique_id=112359719]
+script = ExtResource("1_sc60d")

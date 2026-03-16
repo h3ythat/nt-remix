@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bwxu5h4fj7yh6"]
+
+[ext_resource type="Script" uid="uid://c3vi4k0nn8yp" path="res://Assets/Player/movement_script.gd" id="1_6miq6"]
+[ext_resource type="Texture2D" uid="uid://c32felugxhjyg" path="res://Assets/Player/McBurger/mcburger.png" id="1_61lih"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6miq6"]
+radius = 17.029387
+
+[node name="Player" type="Node2D" unique_id=1562772312]
+
+[node name="player_body" type="CharacterBody2D" parent="." unique_id=559259186]
+script = ExtResource("1_6miq6")
+
+[node name="Sprite2D" type="Sprite2D" parent="player_body" unique_id=157633531]
+scale = Vector2(0.99601656, 1)
+texture = ExtResource("1_61lih")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player_body" unique_id=654315236]
+scale = Vector2(0.99601656, 1)
+shape = SubResource("CircleShape2D_6miq6")
+
+[node name="Camera2D" type="Camera2D" parent="player_body" unique_id=1894592992]
