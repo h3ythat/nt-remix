@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c3vi4k0nn8yp" path="res://Assets/Player/movement_script.gd" id="1_6miq6"]
 [ext_resource type="Texture2D" uid="uid://c32felugxhjyg" path="res://Assets/Player/McBurger/mcburger.png" id="1_61lih"]
+[ext_resource type="PackedScene" uid="uid://cfdr3qr7gcadm" path="res://Assets/inGame_UI_Elements/in_game_ui.tscn" id="3_8ft5u"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6miq6"]
 radius = 17.029387
@@ -20,3 +21,10 @@ scale = Vector2(0.99601656, 1)
 shape = SubResource("CircleShape2D_6miq6")
 
 [node name="Camera2D" type="Camera2D" parent="player_body" unique_id=1894592992]
+zoom = Vector2(1.5, 1.5)
+
+[node name="inGame_UI" parent="player_body/Camera2D" unique_id=1070629508 instance=ExtResource("3_8ft5u")]
+offset_left = -576.0
+offset_top = -323.0
+offset_right = -576.0
+offset_bottom = -323.0

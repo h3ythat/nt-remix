@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cfdr3qr7gcadm"]
+
+[ext_resource type="Theme" uid="uid://b6iuebcaife0" path="res://Assets/inGame_UI_Elements/bar_themes/health_bar.tres" id="1_jc8cd"]
+[ext_resource type="Theme" uid="uid://bkgd8mt3ig7a7" path="res://Assets/inGame_UI_Elements/bar_themes/rad_bar.tres" id="2_to2pe"]
+
+[node name="inGame_UI" type="Control" unique_id=1070629508]
+z_index = 10
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -577.0
+offset_top = -324.0
+offset_right = -577.0
+offset_bottom = -324.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.65, 0.65)
+pivot_offset = Vector2(577, 324)
+
+[node name="health_bar" type="ProgressBar" parent="." unique_id=295857568]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 33.0
+offset_right = 307.0
+offset_bottom = 60.0
+pivot_offset = Vector2(125, 14)
+theme = ExtResource("1_jc8cd")
+show_percentage = false
+
+[node name="lvl_xp" type="ProgressBar" parent="." unique_id=1309787789]
+layout_mode = 0
+offset_left = -9.0
+offset_top = 26.0
+offset_right = 65.0
+offset_bottom = 60.0
+rotation = 1.5707964
+pivot_offset = Vector2(37.000004, 17)
+theme = ExtResource("2_to2pe")
+show_percentage = false
