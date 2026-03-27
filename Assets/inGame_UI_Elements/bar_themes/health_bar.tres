@@ -1,14 +1,22 @@
 [gd_resource type="Theme" format=3 uid="uid://b6iuebcaife0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qvr43"]
-bg_color = Color(1, 0.22745098, 0.21960784, 1)
+bg_color = Color(0.24173045, 0, 0.008021176, 1)
+border_width_left = 2
+border_width_top = 4
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(0.8061529, 0.80134594, 0.7731798, 1)
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1o5x4"]
+bg_color = Color(0.9997466, 0.17683357, 0.1849649, 1)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.8061529, 0.80134594, 0.7731798, 1)
-shadow_size = 5
 
 [resource]
 ProgressBar/constants/outline_size = 1
 ProgressBar/styles/background = SubResource("StyleBoxFlat_qvr43")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_1o5x4")

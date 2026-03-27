@@ -2,6 +2,11 @@
 
 [ext_resource type="Theme" uid="uid://b6iuebcaife0" path="res://Assets/inGame_UI_Elements/bar_themes/health_bar.tres" id="1_jc8cd"]
 [ext_resource type="Theme" uid="uid://bkgd8mt3ig7a7" path="res://Assets/inGame_UI_Elements/bar_themes/rad_bar.tres" id="2_to2pe"]
+[ext_resource type="Material" uid="uid://csyh4swiwxcq7" path="res://Assets/inGame_UI_Elements/weapon_ui/weapon_reload_shader.tres" id="3_yxe1r"]
+[ext_resource type="Script" uid="uid://dxibnx24slb52" path="res://Assets/inGame_UI_Elements/shad_test.gd" id="5_yxe1r"]
+
+[sub_resource type="Theme" id="Theme_to2pe"]
+default_font_size = 20
 
 [node name="inGame_UI" type="Control" unique_id=1070629508]
 z_index = 10
@@ -20,13 +25,24 @@ pivot_offset = Vector2(577, 324)
 
 [node name="health_bar" type="ProgressBar" parent="." unique_id=295857568]
 layout_mode = 0
-offset_left = 58.0
-offset_top = 33.0
-offset_right = 307.0
-offset_bottom = 60.0
-pivot_offset = Vector2(125, 14)
+offset_left = 60.07689
+offset_top = 30.153828
+offset_right = 320.61536
+offset_bottom = 62.461506
+pivot_offset = Vector2(130.76926, 16.923065)
 theme = ExtResource("1_jc8cd")
+value = 100.0
 show_percentage = false
+
+[node name="Label" type="Label" parent="health_bar" unique_id=615247861]
+layout_mode = 0
+offset_left = 1.5384617
+offset_right = 258.46152
+offset_bottom = 29.230774
+theme = SubResource("Theme_to2pe")
+text = "8/8"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="lvl_xp" type="ProgressBar" parent="." unique_id=1309787789]
 layout_mode = 0
@@ -34,7 +50,33 @@ offset_left = -9.0
 offset_top = 26.0
 offset_right = 65.0
 offset_bottom = 60.0
-rotation = 1.5707964
+rotation = -1.5707964
 pivot_offset = Vector2(37.000004, 17)
 theme = ExtResource("2_to2pe")
 show_percentage = false
+
+[node name="Label" type="Label" parent="lvl_xp" unique_id=1893644386]
+layout_mode = 0
+offset_left = 51.38464
+offset_top = -0.153862
+offset_right = 85.230835
+offset_bottom = 29.076912
+rotation = 1.5707964
+theme = SubResource("Theme_to2pe")
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="weapon_1" type="Sprite2D" parent="." unique_id=1137676419]
+texture_filter = 1
+material = ExtResource("3_yxe1r")
+position = Vector2(86, 100)
+offset = Vector2(20, -10)
+script = ExtResource("5_yxe1r")
+weapon_id = 1
+
+[node name="weapon_2" type="Sprite2D" parent="." unique_id=594450808]
+material = ExtResource("3_yxe1r")
+position = Vector2(218, 100)
+script = ExtResource("5_yxe1r")
+weapon_id = 2

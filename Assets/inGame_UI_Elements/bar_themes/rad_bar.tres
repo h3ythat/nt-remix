@@ -1,7 +1,21 @@
 [gd_resource type="Theme" format=3 uid="uid://bkgd8mt3ig7a7"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vgxpn"]
+bg_color = Color(1.7597806e-07, 0.15032634, 0.01200707, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_to2pe"]
-bg_color = Color(0.3254902, 1, 0.3882353, 1)
+bg_color = Color(4.0911136e-06, 0.72981715, 0.16448182, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
 
 [resource]
-ProgressBar/styles/background = SubResource("StyleBoxFlat_to2pe")
+ProgressBar/styles/background = SubResource("StyleBoxFlat_vgxpn")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_to2pe")

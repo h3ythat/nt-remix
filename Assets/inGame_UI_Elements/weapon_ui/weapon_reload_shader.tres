@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://csyh4swiwxcq7"]
+
+[ext_resource type="Shader" uid="uid://cfhjy21pkev4s" path="res://Assets/inGame_UI_Elements/weapon_ui/weapon_shader.gdshader" id="1_hemt3"]
+
+[resource]
+shader = ExtResource("1_hemt3")
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/fill_color = Color(0, 0, 0, 1)
+shader_parameter/outline_thickness = 2.0
+shader_parameter/enable_fill = true
+shader_parameter/enable_reload = false
+shader_parameter/reload_progress = 1.0
+shader_parameter/reload_color = Color(1, 1, 1, 0.6)
+shader_parameter/reload_edge_sharpness = 8.0

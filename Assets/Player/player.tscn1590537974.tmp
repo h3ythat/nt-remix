@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bwxu5h4fj7yh6"]
+
+[ext_resource type="Script" uid="uid://c3vi4k0nn8yp" path="res://Assets/Player/movement_script.gd" id="1_6miq6"]
+[ext_resource type="Texture2D" uid="uid://c32felugxhjyg" path="res://Assets/Player/McBurger/mcburger.png" id="1_61lih"]
+[ext_resource type="Resource" uid="uid://8fffkvcesu44" path="res://Assets/Player/McBurger/McBurger.tres" id="2_5jfoa"]
+[ext_resource type="PackedScene" uid="uid://cfdr3qr7gcadm" path="res://Assets/inGame_UI_Elements/in_game_ui.tscn" id="3_8ft5u"]
+[ext_resource type="PackedScene" uid="uid://ch6ll1k4030x7" path="res://Assets/Weapons/Weapon_resources/weapon.tscn" id="5_5j20w"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6miq6"]
+radius = 17.029387
+
+[node name="player_body" type="CharacterBody2D" unique_id=559259186 groups=["player"]]
+script = ExtResource("1_6miq6")
+char_res = ExtResource("2_5jfoa")
+
+[node name="char_sprite" type="Sprite2D" parent="." unique_id=157633531]
+z_index = 5
+scale = Vector2(0.99601656, 1)
+texture = ExtResource("1_61lih")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=654315236]
+scale = Vector2(0.99601656, 1)
+shape = SubResource("CircleShape2D_6miq6")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1894592992]
+zoom = Vector2(1.5, 1.5)
+
+[node name="inGame_UI" parent="Camera2D" unique_id=1070629508 instance=ExtResource("3_8ft5u")]
+offset_left = -576.0
+offset_top = -323.0
+offset_right = -576.0
+offset_bottom = -323.0
+
+[node name="weapon" parent="." unique_id=926315546 instance=ExtResource("5_5j20w")]

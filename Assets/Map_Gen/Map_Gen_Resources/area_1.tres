@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MapGenVariant" format=3 uid="uid://crfbwk6a02mdd"]
+
+[ext_resource type="Script" uid="uid://vcm0qpugvpmc" path="res://Assets/Map_Gen/Map_Gen_Resources/Map_gen_temp.gd" id="1_yeb8l"]
+
+[resource]
+script = ExtResource("1_yeb8l")
+tiles_placed = 500
+preset_seed = true
+seed = "haysonc wd"
+metadata/_custom_type_script = "uid://vcm0qpugvpmc"

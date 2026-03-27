@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Character" format=3 uid="uid://8fffkvcesu44"]
+
+[ext_resource type="Script" uid="uid://cyteheoewjxj6" path="res://Assets/Player/Charcter_Resources/Character_Template.gd" id="1_4c1pa"]
+[ext_resource type="Texture2D" uid="uid://c32felugxhjyg" path="res://Assets/Player/McBurger/mcburger.png" id="1_sjwej"]
+
+[resource]
+script = ExtResource("1_4c1pa")
+Char_sprite = ExtResource("1_sjwej")
+Speed = 300.0
+metadata/_custom_type_script = "uid://cyteheoewjxj6"

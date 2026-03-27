@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ch6ll1k4030x7"]
+
+[ext_resource type="Texture2D" uid="uid://8ij2nfxvg32a" path="res://Assets/Weapons/Textures/ranch_rifle.png" id="1_tqgko"]
+[ext_resource type="Script" uid="uid://cr05puw715jfn" path="res://player_weapon.gd" id="2_cpn42"]
+[ext_resource type="Resource" uid="uid://dqs3i42mcxjsw" path="res://Assets/Weapons/Weapon_resources/ranch_rifle.tres" id="3_cpn42"]
+
+[node name="weapon" type="Sprite2D" unique_id=926315546]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_tqgko")
+offset = Vector2(28, -22)
+script = ExtResource("2_cpn42")
+weapon_res = ExtResource("3_cpn42")

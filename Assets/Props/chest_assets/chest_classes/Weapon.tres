@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ChestType" format=3 uid="uid://cmvm812o6bm5p"]
+
+[ext_resource type="Texture2D" uid="uid://c8v4pn1a5xfy4" path="res://Assets/Props/chest_assets/textures/wacbonalds_chest_close.png" id="1_ndkrt"]
+[ext_resource type="Script" uid="uid://bh4jum0cxqiws" path="res://Assets/Props/chest_assets/chest_resource_template.gd" id="1_ocnbm"]
+[ext_resource type="Texture2D" uid="uid://cfn8iodaheqfv" path="res://Assets/Props/chest_assets/textures/wacbonalds_chest_open.png" id="2_e74of"]
+
+[resource]
+script = ExtResource("1_ocnbm")
+open_sprite = ExtResource("2_e74of")
+closed_sprite = ExtResource("1_ndkrt")
+metadata/_custom_type_script = "uid://bh4jum0cxqiws"

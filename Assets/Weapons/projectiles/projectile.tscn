@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://6m0lbn10f7uq"]
+
+[ext_resource type="Script" uid="uid://c4jx8j1m6rj55" path="res://projectile_class.gd" id="1_3qok7"]
+[ext_resource type="Resource" uid="uid://o5tysd3nrpr2" path="res://Assets/Weapons/projectiles/ranch.tres" id="2_x7xg2"]
+
+[node name="projectile" type="CharacterBody2D" unique_id=1275462449 node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_3qok7")
+proj_type = ExtResource("2_x7xg2")
+sprite = NodePath("texture")
+
+[node name="texture" type="Sprite2D" parent="." unique_id=1373067726]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1692336660]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1963335896]
+position = Vector2(0.5, -1)

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="weapon_resource" format=3 uid="uid://dqs3i42mcxjsw"]
+
+[ext_resource type="Script" uid="uid://dm4p32jikmgvv" path="res://Assets/Weapons/weapon_template.gd" id="1_sjhct"]
+[ext_resource type="Texture2D" uid="uid://8ij2nfxvg32a" path="res://Assets/Weapons/Textures/ranch_rifle.png" id="2_4301g"]
+
+[resource]
+script = ExtResource("1_sjhct")
+weapon_id = 1
+weapon_name = "Ranch Rifle"
+sprite_anchor_point = Vector2(28, -22)
+sprite = ExtResource("2_4301g")
+firing_position = Vector2(56, -6)
+metadata/_custom_type_script = "uid://dm4p32jikmgvv"

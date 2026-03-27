@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="projectile_temp" format=3 uid="uid://o5tysd3nrpr2"]
+
+[ext_resource type="Script" uid="uid://bc2dttyoo5gwj" path="res://Assets/Weapons/projectile_effects/projectile_temp.gd" id="1_vjna5"]
+[ext_resource type="Texture2D" uid="uid://dd2y7nwusf3h2" path="res://Assets/Weapons/projectile_effects/ranch_projectile.png" id="2_s3eq6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j6ocb"]
+size = Vector2(57, 28)
+
+[resource]
+script = ExtResource("1_vjna5")
+bullet_speed = 500.0
+sprite = ExtResource("2_s3eq6")
+area_hitbox = SubResource("RectangleShape2D_j6ocb")
+scale = Vector2(0.5, 0.5)
+metadata/_custom_type_script = "uid://bc2dttyoo5gwj"
