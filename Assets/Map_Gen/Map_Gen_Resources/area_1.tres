@@ -5,6 +5,7 @@
 [resource]
 script = ExtResource("1_yeb8l")
 tiles_placed = 500
+weaponChestCount = 10
 preset_seed = true
-seed = "haysonc wd"
+seed = "sahudik ajhndui  "
 metadata/_custom_type_script = "uid://vcm0qpugvpmc"

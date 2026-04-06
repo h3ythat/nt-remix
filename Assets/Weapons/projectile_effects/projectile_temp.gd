@@ -1,7 +1,7 @@
 extends Resource
 class_name projectile_temp
 
-enum bullet_class {RANCH, DEFAULT}
+enum bullet_class {RANCH, KETCHUP}
 
 @export var bullet_type: bullet_class
 @export var bullet_speed: float = 5

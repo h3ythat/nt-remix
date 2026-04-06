@@ -10,4 +10,6 @@ weapon_name = "Ranch Rifle"
 sprite_anchor_point = Vector2(28, -22)
 sprite = ExtResource("2_4301g")
 firing_position = Vector2(56, -6)
+weapon_chest_offset = Vector2(5, -15)
+weapon_chest_scale = Vector2(0.5, 0.5)
 metadata/_custom_type_script = "uid://dm4p32jikmgvv"

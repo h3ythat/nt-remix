@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://chybbgirekvwx"]
+
+[ext_resource type="Script" uid="uid://b1qsljf8febw1" path="res://Assets/Weapons/pick_up/weapon_pick_up.gd" id="1_htrh8"]
+[ext_resource type="Shader" uid="uid://cfhjy21pkev4s" path="res://Assets/inGame_UI_Elements/weapon_ui/weapon_shader.gdshader" id="1_isblr"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xdbk0"]
+shader = ExtResource("1_isblr")
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/fill_color = Color(0, 0, 0, 0)
+shader_parameter/outline_thickness = 2.0
+shader_parameter/enable_fill = false
+shader_parameter/enable_reload = false
+shader_parameter/reload_progress = 0.0
+shader_parameter/reload_color = Color(1, 1, 1, 0.6)
+shader_parameter/reload_edge_sharpness = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_isblr"]
+radius = 74.02702
+
+[node name="weapon_pick_up" type="Sprite2D" unique_id=286564208]
+z_index = 7
+material = SubResource("ShaderMaterial_xdbk0")
+offset = Vector2(5, -15)
+script = ExtResource("1_htrh8")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1452789604 groups=["interactable", "weapon_pick_up"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=95560270]
+shape = SubResource("CircleShape2D_isblr")

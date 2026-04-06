@@ -34,9 +34,12 @@ func fire():
 	var projectile = preload("res://Assets/Weapons/projectiles/projectile.tscn")
 	var selected_proj_type: projectile_temp =  load("res://Assets/Weapons/projectiles/"+projectile_temp.bullet_class.find_key(weapon_res.proj_shot)+".tres")
 	#print(("res://Assets/Weapons/projectiles/"+projectile_temp.bullet_class.find_key(weapon_res.proj_shot)+".tress"))
+	
 	projectile = projectile.instantiate()
 	projectile.proj_type = selected_proj_type
 	projectile.global_position = fire_pos.global_position
+	
+	
 	
 	var proj_charbody: CharacterBody2D = projectile
 	proj_charbody.look_at(get_global_mouse_position())

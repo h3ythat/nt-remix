@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="weapon_resource" format=3 uid="uid://c0jjvpjqs8o0h"]
+
+[ext_resource type="Script" uid="uid://dm4p32jikmgvv" path="res://Assets/Weapons/weapon_template.gd" id="1_ppp1v"]
+[ext_resource type="Texture2D" uid="uid://2kf1tpgfniew" path="res://pixelorama projects/weapons_area_1_0002.png" id="2_ppp1v"]
+
+[resource]
+script = ExtResource("1_ppp1v")
+weapon_id = 1
+weapon_name = "Tomato Paste"
+sprite_anchor_point = Vector2(28, -22)
+sprite = ExtResource("2_ppp1v")
+firing_position = Vector2(56, -5)
+proj_shot = 1
+weapon_chest_offset = Vector2(5, -15)
+weapon_chest_scale = Vector2(0.5, 0.5)
+metadata/_custom_type_script = "uid://dm4p32jikmgvv"

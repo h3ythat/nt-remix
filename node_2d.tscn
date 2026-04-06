@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://6ueug0i88upc"]
+
+[ext_resource type="Script" uid="uid://bc8sau1ryxd4j" path="res://Assets/Player/terp.gd" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://bq2vnaphflw6w" path="res://Zenva/Sprites/Characters/character_0015.png" id="2_epypp"]
+
+[node name="Node2D" type="Node2D" unique_id=609870121]
+script = ExtResource("1_0e48y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1685932916]
+texture = ExtResource("2_epypp")

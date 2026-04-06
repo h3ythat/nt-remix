@@ -2,7 +2,7 @@
 
 [ext_resource type="Theme" uid="uid://b6iuebcaife0" path="res://Assets/inGame_UI_Elements/bar_themes/health_bar.tres" id="1_jc8cd"]
 [ext_resource type="Theme" uid="uid://bkgd8mt3ig7a7" path="res://Assets/inGame_UI_Elements/bar_themes/rad_bar.tres" id="2_to2pe"]
-[ext_resource type="Material" uid="uid://csyh4swiwxcq7" path="res://Assets/inGame_UI_Elements/weapon_ui/weapon_reload_shader.tres" id="3_yxe1r"]
+[ext_resource type="Material" uid="uid://bluga1orwnlm4" path="res://Assets/inGame_UI_Elements/weapon_slot_shader_materials/highlighted.material" id="3_n4evb"]
 [ext_resource type="Script" uid="uid://dxibnx24slb52" path="res://Assets/inGame_UI_Elements/shad_test.gd" id="5_yxe1r"]
 
 [sub_resource type="Theme" id="Theme_to2pe"]
@@ -69,14 +69,14 @@ vertical_alignment = 1
 
 [node name="weapon_1" type="Sprite2D" parent="." unique_id=1137676419]
 texture_filter = 1
-material = ExtResource("3_yxe1r")
+material = ExtResource("3_n4evb")
 position = Vector2(86, 100)
 offset = Vector2(20, -10)
 script = ExtResource("5_yxe1r")
 weapon_id = 1
 
 [node name="weapon_2" type="Sprite2D" parent="." unique_id=594450808]
-material = ExtResource("3_yxe1r")
+material = ExtResource("3_n4evb")
 position = Vector2(218, 100)
 script = ExtResource("5_yxe1r")
 weapon_id = 2

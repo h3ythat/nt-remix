@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://ch6ll1k4030x7"]
+
+[ext_resource type="Texture2D" uid="uid://8ij2nfxvg32a" path="res://Assets/Weapons/Textures/ranch_rifle.png" id="1_a14f8"]
+[ext_resource type="Shader" uid="uid://cfhjy21pkev4s" path="res://Assets/inGame_UI_Elements/weapon_ui/weapon_shader.gdshader" id="1_fxpch"]
+[ext_resource type="Script" uid="uid://cr05puw715jfn" path="res://player_weapon.gd" id="2_fxpch"]
+[ext_resource type="Resource" uid="uid://dqs3i42mcxjsw" path="res://Assets/Weapons/Weapon_resources/ranch_rifle.tres" id="3_6rugk"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6rugk"]
+shader = ExtResource("1_fxpch")
+shader_parameter/outline_color = Color(0, 0, 0, 1)
+shader_parameter/fill_color = Color(0, 0, 0, 1)
+shader_parameter/outline_thickness = 2.0
+shader_parameter/enable_fill = false
+shader_parameter/enable_reload = false
+shader_parameter/reload_progress = 1.0
+shader_parameter/reload_color = Color(1, 1, 1, 0.6)
+shader_parameter/reload_edge_sharpness = 8.0
+
+[node name="weapon" type="Sprite2D" unique_id=926315546]
+material = SubResource("ShaderMaterial_6rugk")
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("1_a14f8")
+offset = Vector2(28, -22)
+script = ExtResource("2_fxpch")
+weapon_res = ExtResource("3_6rugk")

@@ -31,3 +31,4 @@ func _process(delta: float) -> void:
 		initiated = true
 func new_weapon_equip(offset_pos: Vector2, new_texture: Texture2D):
 	offset = offset_pos
+	texture = new_texture

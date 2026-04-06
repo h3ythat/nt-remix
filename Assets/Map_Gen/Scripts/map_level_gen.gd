@@ -123,7 +123,9 @@ func dir_matcher(dir: Vector2):
 		Vector2.DOWN:
 			return [Vector2i(loc.x, loc.y + 1), Vector2i(loc.x + 1, loc.y), Vector2i(loc.x - 1, loc.y)]
 			#Returning Straight (south aka down) [0], Left (east aka right) [1], Right (west aka left) [2]]
-	
+
+
+var chest_rng = RandomNumberGenerator.new()
 func drunk_walk():
 	
 	var squareRoom = rng.randf()
@@ -181,9 +183,20 @@ func drunk_walk():
 			print("WEAPON TILE!!!", chest)
 			var weapon_chest: temp_chest = load("res://Assets/Props/chest_assets/chest_temp.tscn").instantiate()
 			weapon_chest.chestType = load("res://Assets/Props/chest_assets/chest_classes/Weapon.tres")
-			
 			weapon_chest.position = global_helper.map.map_to_local(loc)
+			
+			
+			chest_rng.seed = rng.seed + chest 
+			rng.randf()
+			chest_rng.state = rng.state + 1
+			var temp_wep_resource: weapon_resource = weapon_resource.new()
+			var chosen_weapon_str: String = temp_wep_resource.weapon_pool_roll(global_helper.area_id, chest_rng)
+			temp_wep_resource = load("res://Assets/Weapons/Weapon_resources/"+chosen_weapon_str+".tres")
+			
+			
+			
 			self.get_tree().current_scene.add_child(weapon_chest)
+			weapon_chest.weapon_inside = temp_wep_resource
 			weapon_chests -= 1
 			
 		

@@ -4,14 +4,19 @@
 [ext_resource type="Texture2D" uid="uid://c32felugxhjyg" path="res://Assets/Player/McBurger/mcburger.png" id="1_61lih"]
 [ext_resource type="Resource" uid="uid://8fffkvcesu44" path="res://Assets/Player/McBurger/McBurger.tres" id="2_5jfoa"]
 [ext_resource type="PackedScene" uid="uid://cfdr3qr7gcadm" path="res://Assets/inGame_UI_Elements/in_game_ui.tscn" id="3_8ft5u"]
-[ext_resource type="PackedScene" uid="uid://ch6ll1k4030x7" path="res://Assets/Weapons/Weapon_resources/weapon.tscn" id="5_5j20w"]
+[ext_resource type="Material" uid="uid://bluga1orwnlm4" path="res://Assets/inGame_UI_Elements/weapon_slot_shader_materials/highlighted.material" id="3_aqk3a"]
+[ext_resource type="Material" uid="uid://wxjcuhm6cfqr" path="res://Assets/inGame_UI_Elements/weapon_slot_shader_materials/default.material" id="4_rul8u"]
+[ext_resource type="Script" uid="uid://bc8sau1ryxd4j" path="res://Assets/Player/terp.gd" id="7_rul8u"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6miq6"]
 radius = 17.029387
 
-[node name="player_body" type="CharacterBody2D" unique_id=559259186 groups=["player"]]
+[node name="player_body" type="CharacterBody2D" unique_id=559259186 node_paths=PackedStringArray("interact_area") groups=["player"]]
 script = ExtResource("1_6miq6")
 char_res = ExtResource("2_5jfoa")
+selected_material = ExtResource("3_aqk3a")
+default_material = ExtResource("4_rul8u")
+interact_area = NodePath("interact_area")
 
 [node name="char_sprite" type="Sprite2D" parent="." unique_id=157633531]
 z_index = 5
@@ -31,4 +36,11 @@ offset_top = -323.0
 offset_right = -576.0
 offset_bottom = -323.0
 
-[node name="weapon" parent="." unique_id=926315546 instance=ExtResource("5_5j20w")]
+[node name="interact_area" type="Area2D" parent="." unique_id=2088466278]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interact_area" unique_id=1606797227]
+scale = Vector2(0.99601656, 1)
+shape = SubResource("CircleShape2D_6miq6")
+script = ExtResource("7_rul8u")
+
+[connection signal="area_entered" from="interact_area" to="." method="_on_interact_area_area_entered"]
